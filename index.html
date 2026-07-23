@@ -5,14 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EliCar 90'</title>
     <link rel="stylesheet" href="style.css">
+    <script type="module" src="/formulario.js"></script>
 </head>
 <body>
-    <header class="cebecalho">
+    <header class="cabecalho">
         <div class="logo">
-            EliCar
-            <p>O lugar ideal para quem busca seu clássico dos anos 90!</p>
+            <img src="/carros/logo.jpg" alt="logo">
+            <div class="texto-logo">
+                <h1>Eli<span>Car</span></h1> 
+                <p>O lugar ideal para quem busca seu clássico dos anos 90!</p>
+            </div>
         </div>
-        <nav class="navegacao"></nav>
+        <nav class="navegacao">
             <a href="#">Home</a>
             <a href="#">Carros</a>
             <a href="#">Serviços</a>
@@ -27,23 +31,25 @@
                 <img src="/carros/mazda2.jpg" alt="mazda2">
             </div>
             <h3>Descrição:</h3>
-            <p>Motorização: 
-                1,3L biturbo 280cv | Câmbio: Automático de 6 marchas.    
-            </p>
+            <p>O Mazda RX-7 é um lendário carro esportivo japonês (JDM), famoso por seu motor rotativo Wankel, tração traseira e design aerodinâmico com faróis escamoteáveis. É um ícone da cultura de carros modificados e de drift.</p>
+            <h3>Motorização: 
+                1.3 biturbo 280cv | Câmbio: Automático de 6 marchas.    
+            </h3>
             <div class="preco">
                 Valor: R$349.990,00
             </div>
         </article>
         <article class="destaque">
-            <span>Mitsubishi Lancer Evolution III 1995</span>
+            <span class="carro">Mitsubishi Lancer Evolution III 1995</span>
             <div class="slideshow">
                 <img src="/carros/lancer.jpg" alt="lancer1">
                 <img src="/carros/lancer2.jpg" alt="lancer2">
             </div>
             <h3>Descrição:</h3>
-            <p>Motorização: 
-                2.0 turbo de 270cv tração integral | Câmbio: Manual de 5 marchas.    
-            </p>
+            <p>O Mitsubishi Lancer Evolution III é um ícone dos anos 90. Projetado para as pistas e ralis, destacou-se pelo lendário (4G63), tração integral e aerodinâmica agressiva</p>
+            <h3>Motorização: 
+                2.0 turbo de 270cv | Câmbio: Manual de 5 marchas.    
+            </h3>
             <div class="preco">
                 Valor: R$149.990,00
             </div>
@@ -55,9 +61,10 @@
                 <img src="/carros/subaru2.jpg" alt="subaru2">
             </div>
             <h3>Descrição:</h3>
-            <p>Motorização: 
+            <p>O Subaru Impreza é um clássico que inaugurou a icônica primeira geração da marca. Ficou mundialmente conhecido pela robustez da sua tração integral Symmetrical AWD e, nas versões esportivas, pela herança imbatível nos ralis</p>
+            <h3>Motorização: 
                 2.5 turbo de 230cv tração integral | Câmbio: Manual de 5 marchas.    
-            </p>
+            </h3>
             <div class="preco">
                 Valor: R$139.990,00
             </div>
@@ -69,15 +76,16 @@
                 <img src="/carros/skyline2.jpg" alt="skyline2">
             </div>
             <h3>Descrição:</h3>
-            <p>Motorização: 
+            <p>O Nissan Skyline GT-R R34 é um dos carros esportivos mais lendários do mundo. Ícone da cultura de rua e de videogames, possuindo um design agressivo. </p>
+            <h3>Motorização: 
                 2.6 biturbo 280cv | Câmbio: Manual de 6 marchas.    
-            </p>
+            </h3>
             <div class="preco">
                 Valor: R$499.990,00
             </div>
         </article>
-        <h3>Quer descobrir curiosidades dos carros anos 90?</h3>
-        <button>Inscreva-se aqui!</button>
+        <h3>Quer descobrir curiosidades dos carros anos 90? <button>Inscreva-se aqui!</button></h3>
+        
         <h2>Gostou de algum veículo? Nos envie uma proposta!</h2>
         
         <form id="form-proposta" class="formulario">
@@ -91,23 +99,23 @@
                 <label for="telefone">Telefone: </label>
                 <input type="text" id="telefone" required>
 
-                <label for="mensagem">Mensagem</label>
+                <label for="mensagem">Mensagem: </label>
                 <input type="text" id="mensagem">
 
                 <label for="cep">CEP: </label>
                 <input type="text" id="cep" required>
 
-                <label for="rua">Rua: </label>
-                <input type="text" id="email" required>
+                <label for="rua">Logadouro: </label>
+                <input type="text" id="logradouro" required>
 
                 <label for="numero">Número: </label>
-                <input type="text" id="email" required>
+                <input type="text" id="numero" required>
 
                 <label for="bairro">Bairro: </label>
-                <input type="text" id="email" required>
+                <input type="text" id="bairro" required>
 
                 <label for="cidade">Cidade: </label>
-                <input type="text" id="email" required>
+                <input type="text" id="cidade" required>
 
                 <label for="uf">UF: </label>
                 <input type="text" id="uf"  maxlength="2" required>

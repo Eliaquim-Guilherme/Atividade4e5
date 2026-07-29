@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EliCar 90'</title>
-    <link rel="stylesheet" href="style.css">
-    <script type="module" src="/formulario.js"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <script type="module" src="../js/formulario.js"></script>
 </head>
 <body>
     <header class="cabecalho">
@@ -84,7 +84,7 @@
                 Valor: R$499.990,00
             </div>
         </article>
-        <h3>Quer descobrir curiosidades dos carros anos 90? <button>Inscreva-se aqui!</button></h3>
+        <h2>Quer descobrir curiosidades dos carros anos 90? <button>Inscreva-se aqui!</button></h2>
         
         <h2>Gostou de algum veículo? Nos envie uma proposta!</h2>
         
@@ -100,32 +100,40 @@
                 <input type="text" id="telefone" required>
 
                 <label for="mensagem">Mensagem: </label>
-                <input type="text" id="mensagem">
-
-                <label for="cep">CEP: </label>
-                <input type="text" id="cep" required>
+                <input type="text" id="mensagem" row="5" cols="30">
 
                 <label for="rua">Logadouro: </label>
                 <input type="text" id="logradouro" required>
 
-                <label for="numero">Número: </label>
-                <input type="text" id="numero" required>
+                <div class="campo-curto">
+                    <label for="cep">CEP: </label>
+                    <input type="text" id="cep" required>
 
-                <label for="bairro">Bairro: </label>
-                <input type="text" id="bairro" required>
+                    <label for="numero">Número: </label>
+                    <input type="text" id="numero" required>
 
-                <label for="cidade">Cidade: </label>
-                <input type="text" id="cidade" required>
+                    <label for="bairro">Bairro: </label>
+                    <input type="text" id="bairro" required>
 
-                <label for="uf">UF: </label>
-                <input type="text" id="uf"  maxlength="2" required>
-                <button class="btn btn--primary">Enviar</button>
+                    <label for="cidade">Cidade: </label>
+                    <input type="text" id="cidade" required>
+
+                    <label for="uf">UF: </label>
+                    <input type="text" id="uf"  maxlength="2" required>
+                
+                    <button type="submit" id="btn">Enviar</button>
+                </div>
             </div>
         </form>
         
     </main>
     <footer class="rodape">
         <p>&copy; 2026 EliCar 90' - Desenvolvido por Eliaquim</p>
+        <a href="#">Termos </a>
+        <a href="#">Privacidade </a>
+        <a href="#">Contatos </a>
+        <a href="#">Redes Sociais </a>
     </footer>
+    <script src="../js/proposta.js"></script>
 </body>
 </html>

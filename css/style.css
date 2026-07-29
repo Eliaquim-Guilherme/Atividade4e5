@@ -128,6 +128,10 @@ body{
 
 }
 /*Main*/
+.principal h2{
+  text-align: center;
+  padding: 10px;
+}
 
 .destaque{
   background-color: #0066CC;
@@ -142,6 +146,12 @@ body{
 
 .destaque h3{
   padding: 10px;
+}
+button{
+  color: #0066CC;
+  padding: 8px;
+  border-radius: 5px;
+  
 }
 .carro{
   font-size: 25px;
@@ -166,7 +176,8 @@ body{
 .formulario label{
   font-size: 15px;
   margin: 14px 0 4px;
-  display: block;  
+  display: block;
+  
 }
 
 .formulario input{
@@ -175,5 +186,36 @@ body{
   padding: 10px;
   border: 1px solid black;
   border-radius: 5px;
-  
+}
+
+#mensagem{
+  height: 100px;
+  padding-top: 10px;
+  padding-bottom: 80px;
+}
+.campo-curto{
+  display: flex;
+  gap: 12px;
+  margin: 14px;
+  align-items: baseline;
+}
+.btn{
+  background-color:#0066CC;
+  color: #FFFFFF;
+  border-color:#0066CC;
+}
+.rodape{
+  text-align: center;
+  font-size: 15px; 
+}
+
+.rodape a{
+  text-decoration: none;
+  color: #FFFFFF;
+  margin: 20px;  
+}
+
+.rodape a:hover{
+  color: #0066CC;
+  text-transform:uppercase;
 }

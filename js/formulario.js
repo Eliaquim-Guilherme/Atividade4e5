@@ -1,4 +1,4 @@
-import { buscarCep } from "./services/viacep.js";
+import { buscarCep } from "../services/viacep.js";
 
 let form = document.querySelector('#form-proposta')
 let campoCep = document.querySelector('#cep')
